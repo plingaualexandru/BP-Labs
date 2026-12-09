@@ -1,0 +1,5 @@
+Romania Bucuresti Europa 238397 19000000
+Franta Paris Europa 551695 67000000
+Brazilia Brasilia America 8515767 213000000
+Egipt Cairo Africa 1002450 104000000
+Japonia Tokyo Asia 377975 125000000
